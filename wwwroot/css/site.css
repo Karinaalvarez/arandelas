@@ -1,0 +1,85 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+/* Estilos adicionales para la aplicación */
+.card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.card-header {
+  font-weight: bold;
+}
+
+#display {
+  font-size: 1.5rem;
+  font-weight: bold;
+  height: 50px;
+}
+
+.btn-light {
+  background-color: #f8f9fa;
+  border-color: #ddd;
+}
+
+.btn-light:hover {
+  background-color: #e9ecef;
+}
+
+.btn-warning {
+  font-weight: bold;
+}
+
+.btn-success {
+  font-weight: bold;
+}
+
+.btn-danger {
+  font-weight: bold;
+}
+
+/* Estilos para las expresiones matemáticas */
+#originalFunction, #derivativeResult, #integralResult {
+  min-height: 40px;
+  background-color: #f8f9fa;
+  font-family: 'Courier New', monospace;
+}
+
+/* Estilos para el teclado simbólico */
+.symbolic-keyboard .btn {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.symbolic-keyboard .btn-info {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+    color: white;
+}
+
+.symbolic-keyboard .btn-info:hover {
+    background-color: #138496;
+    border-color: #117a8b;
+}
+
+/* Añadir estos estilos al final del archivo site.css */
